@@ -8,7 +8,6 @@ nenhum CDN de runtime (React/Babel/unpkg).
 
 ```
 index.html      → a página inteira (HTML + CSS embutido)
-assets/         → imagens (cabeçalho e capa do botão)
 vercel.json     → configuração de deploy estático
 ```
 
@@ -29,9 +28,11 @@ Depois acesse http://localhost:3000
 Tudo está em `index.html`:
 
 - **Link do WhatsApp:** atributo `href` do `<a class="link-card">`.
-- **Imagens:** `assets/cabecalho.png` (topo) e `assets/capa-conteudo.png` (botão).
+- **Textos do topo e dos botões:** são texto em código. Pra mudar um botão, edite o `<p class="texto">` dentro do `<a class="link-card">`. A parte em destaque (cor taupe, negrito) fica dentro de `<strong>`. No topo, a cor taupe fica em `<span class="destaque">`.
+- **Novo botão:** copie um `<a class="link-card">` inteiro, troque o `href` e o texto.
 - **Instagram / e-mail:** `href` dos `<a class="social-btn">`.
-- **Cores:** `#28140d` (fundo) e `#f5ebd6` (texto) no `<style>`.
+- **Cores da Digital Flly:** variáveis no `<style>`: `--cafe` `#27150D` (fundo), `--papel` `#EDE9E7` (texto) e `--taupe` `#866E56` (destaque).
+- **Fontes:** Poppins (identidade da marca) e Caveat no subtítulo manuscrito.
 
 ## Deploy no Vercel (configuração recomendada)
 

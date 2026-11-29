@@ -8,14 +8,14 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Caveat:wght@600&display=swap" rel="stylesheet">
 
   <style>
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
-      background-color: #28140d;
-      color: #f5ebd6;
+      background-color: #27150D;
+      color: #EDE9E7;
       font-family: 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif;
       letter-spacing: -0.01em;
       -webkit-font-smoothing: antialiased;
@@ -38,27 +38,49 @@
       display: flex; flex-direction: column; align-items: center;
     }
 
+    :root {
+      --cafe: #27150D;
+      --papel: #EDE9E7;
+      --taupe: #866E56;
+    }
+
     .header {
-      width: 118%; margin: 0 -9% 16px; user-select: none;
+      width: 118%; margin: 0 -9% 16px; user-select: none; text-align: center;
+      aspect-ratio: 897 / 282; container-type: inline-size;
+      display: flex; flex-direction: column; justify-content: center;
       animation: fllyUp 0.6s cubic-bezier(0.16,1,0.3,1) both;
     }
-    .header img { display: block; width: 100%; height: auto; }
+    .header h1 {
+      margin: 0; font-weight: 500; font-size: 10.7cqi; line-height: 1.15;
+      letter-spacing: -0.055em; color: var(--papel); white-space: nowrap;
+    }
+    .header .sub {
+      margin: 0.2em 0 0; font-family: 'Caveat', cursive; font-weight: 600;
+      font-size: 4cqi; line-height: 1.2; color: var(--papel);
+    }
+    .destaque { color: var(--taupe); }
 
     .links { width: 100%; display: flex; flex-direction: column; gap: 24px; }
     .link-card {
-      display: block; position: relative; overflow: hidden; border-radius: 16px;
-      border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden; border-radius: 16px;
+      aspect-ratio: 897 / 282; container-type: inline-size;
+      border: 1px solid rgba(255,255,255,0.08); background: var(--cafe);
       box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);
       transition: background 0.3s ease, transform 0.3s ease; text-decoration: none;
       animation: fllyUp 0.5s cubic-bezier(0.16,1,0.3,1) both;
     }
-    .link-card:hover  { background: rgba(255,255,255,0.08); transform: scale(1.02); }
+    .link-card:hover  { transform: scale(1.02); }
     .link-card:active { transform: scale(0.98); }
-    .link-card .ratio { width: 100%; aspect-ratio: 897 / 282; }
-    .link-card .ratio img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .link-card .texto {
+      position: relative; z-index: 1; margin: 0; padding: 0 6cqi; text-align: center;
+      font-weight: 400; font-size: 5.3cqi; line-height: 0.98; letter-spacing: -0.045em;
+      color: var(--papel);
+    }
+    .link-card .texto strong { font-weight: 700; color: var(--taupe); }
     .link-card .overlay {
       position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(to top, rgba(40,20,13,0.4), transparent);
+      background: linear-gradient(to top, rgba(39,21,13,0.4), transparent);
     }
 
     .foot {
@@ -91,26 +113,23 @@
   <div class="wrap">
     <main class="page">
 
-      <div class="header">
-        <img src="assets/cabecalho.png" alt="Seja bem-vinda (o) — abaixo você vai encontrar todos os nossos serviços" referrerpolicy="no-referrer">
-      </div>
+      <header class="header">
+        <h1>Sej<span class="destaque">a</span> bem-vind<span class="destaque">a</span> (o)</h1>
+        <p class="sub">Abaixo você vai encontrar todos os <span class="destaque">nossos serviços</span></p>
+      </header>
 
       <div class="links">
         <a class="link-card"
            href="https://api.whatsapp.com/send?phone=5534991750918&amp;text=oii%2C%20quero%20contratar%20o%20servi%C3%A7o%20de%20conte%C3%BAdo!"
            target="_blank" rel="noopener noreferrer">
-          <div class="ratio">
-            <img src="assets/capa-conteudo.png" alt="Contratar Conteúdo" referrerpolicy="no-referrer">
-          </div>
+          <p class="texto">Contratar <strong>criação de conteúdo</strong><br>para infoprodutos e mentorias</p>
           <div class="overlay"></div>
         </a>
 
         <a class="link-card"
            href="https://quiz-conteudo-digital.vercel.app"
            target="_blank" rel="noopener noreferrer">
-          <div class="ratio">
-            <img src="assets/capa-quiz.png" alt="Quiz de Conteúdo — O que falta no seu conteúdo?" referrerpolicy="no-referrer">
-          </div>
+          <p class="texto">Quiz de <strong>conteúdo</strong><br>O que <strong>falta</strong> no seu feed?</p>
           <div class="overlay"></div>
         </a>
       </div>
