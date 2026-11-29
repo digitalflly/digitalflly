@@ -27,7 +27,7 @@ Depois acesse http://localhost:3000
 
 Tudo está em `index.html`:
 
-- **Link do WhatsApp:** atributo `href` do `<a class="link-card">`.
+- **Links dos botões:** atributo `href` de cada `<a class="link-card">`. O botão Contratar leva pra aplicação da Estratégia de conteúdo no FlowDesk.
 - **Textos do topo e dos botões:** são texto em código. Pra mudar um botão, edite o `<p class="texto">` dentro do `<a class="link-card">`. A parte em destaque (cor taupe, negrito) fica dentro de `<strong>`. No topo, a cor taupe fica em `<span class="destaque">`.
 - **Novo botão:** copie um `<a class="link-card">` inteiro, troque o `href` e o texto.
 - **Instagram / e-mail:** `href` dos `<a class="social-btn">`.
